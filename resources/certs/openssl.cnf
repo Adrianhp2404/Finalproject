@@ -1,0 +1,7 @@
+# Configuración mínima de OpenSSL para generar claves/certificados de prueba
+# (PHP en Windows no siempre trae openssl.cnf).
+[ req ]
+distinguished_name = req_dn
+prompt = no
+[ req_dn ]
+CN = test
